@@ -1,0 +1,24 @@
+{
+    "Crack": true,
+    "HideWatermark": true,
+    "HideWelcomeScreens": true,
+    "BypassJBDetection": true,
+
+    "ShowMark": true,
+    "MarkText": "cracked by\nGeniusHack\n@ffipa",
+    "MarkDelay": 3.0,
+    "MarkDuration": 6.0,
+    "MarkPosition": "bottom",
+    "PersistentMark": false,
+
+    "ExtraKillWords": [
+        "اسم-كراكر-ثاني",
+        "@someoneelse"
+    ],
+    "IgnoreKillWords": [
+        "crack"
+    ],
+    "ExtraSuites": [
+        "group.com.example.app"
+    ]
+}
